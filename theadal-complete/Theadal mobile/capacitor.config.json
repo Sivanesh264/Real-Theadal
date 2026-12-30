@@ -1,0 +1,6 @@
+{
+  "appId": "com.theadal.mobile",
+  "appName": "THEADAL",
+  "webDir": "dist",
+  "server": { "androidScheme": "http" }
+}

@@ -1,0 +1,25 @@
+.app-footer { display: flex; flex-direction: column; align-items: center; gap: 8px; margin-top: 28px; padding: 18px 0 70px; border-top: 1px solid rgba(255, 248, 238, .16); color: #D5C4AE; font-size: 12px; }
+.app-footer img { width: 140px; height: auto; }
+
+@media (max-width: 620px) {
+  /* Menu bar stays on screen, so the menu also opens after scrolling */
+  .reference-shell:not(.employer-shell) { padding-top: calc(58px + env(safe-area-inset-top, 0px)); }
+  .reference-shell:not(.employer-shell) .reference-header { position: fixed; top: env(safe-area-inset-top, 0px); left: 12px; right: 12px; }
+
+  /* Job card buttons */
+  .reference-content .job-card .job-card-bottom { display: flex; flex-direction: column; align-items: stretch; gap: 10px; }
+  .reference-content .job-card .job-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; width: 100%; margin: 0; }
+  .reference-content .job-card .job-actions > button { width: 100%; min-width: 0; min-height: 40px; justify-content: center; white-space: nowrap; }
+  .reference-content .job-card .job-card-title { flex-direction: column; align-items: flex-start; gap: 8px; }
+
+  /* Assistant header: title and New chat on top, language below */
+  .assistant-chat > header { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; row-gap: 10px; }
+  .assistant-chat > header > div { grid-area: 1 / 1; }
+  .assistant-chat > header > .button { grid-area: 1 / 2; white-space: nowrap; }
+  .assistant-chat > header > :not(div):not(.button) { grid-area: 2 / 1 / 3 / 3; width: 100%; }
+
+  /* Send button */
+  .assistant-composer > button[type="button"] { flex: 0 0 38px; width: 38px; height: 38px; }
+  .assistant-composer > button[type="submit"] { flex: 0 0 auto; width: auto; height: 38px; padding: 0 14px; border-radius: 99px; white-space: nowrap; }
+  .assistant-composer > button[type="submit"]:not(:disabled) { background: #3A2418; color: #FFFFFF; }
+}
