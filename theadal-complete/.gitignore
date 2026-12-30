@@ -1,0 +1,12 @@
+
+.env
+db.sqlite3
+node_modules/
+__pycache__/
+venv/
+.venv/
+media/
+dist/
+*.zip
+*.apk
+local.properties
